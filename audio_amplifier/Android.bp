@@ -16,6 +16,7 @@ cc_library_shared {
     include_dirs: [
         "external/tinyalsa/include",
         "external/tinycompress/include",
+        "kernel/motorola/sm6225/techpack/audio/include/uapi",
         "vendor/qcom/opensource/audio-hal/primary-hal/hal",
         "vendor/qcom/opensource/audio-hal/primary-hal/hal/audio_extn",
         "vendor/qcom/opensource/audio-hal/primary-hal/hal/msm8974",
