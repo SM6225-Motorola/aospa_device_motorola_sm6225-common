@@ -174,6 +174,7 @@ endif
 
 # WiFi
 BOARD_WLAN_DEVICE := qcwcn
+TARGET_PROVIDES_LIBQSAP_SDK := true
 BOARD_HOSTAPD_DRIVER := NL80211
 BOARD_HOSTAPD_PRIVATE_LIB := //hardware/qcom/wlan/qcwcn/wpa_supplicant_8_lib:lib_driver_cmd_$(BOARD_WLAN_DEVICE)
 BOARD_WPA_SUPPLICANT_DRIVER := NL80211
