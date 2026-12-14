@@ -5,18 +5,14 @@
 
 # Add common definitions for Qualcomm
 TARGET_COMMON_QTI_COMPONENTS += \
-    adreno \
     audio \
     av \
     bt \
     display \
-    gps \
     init \
     media \
     overlay \
     perf \
-    qseecomd \
-    telephony \
     usb \
     vibrator \
     wfd \
