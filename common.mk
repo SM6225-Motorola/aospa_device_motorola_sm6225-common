@@ -148,9 +148,9 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     android.hardware.gnss@2.1-impl-qti \
     android.hardware.gnss@2.1-service-qti \
-    gnss@2.0-base.policy \
-    gnss@2.0-xtra-daemon.policy \
-    gnss@2.0-xtwifi-client.policy \
+    gnss@2.0-base.policy.moto \
+    gnss@2.0-xtra-daemon.policy.moto \
+    gnss@2.0-xtwifi-client.policy.moto \
     gnss@2.0-xtwifi-inet-agent.policy \
     libbatching \
     libgeofencing \
@@ -159,8 +159,8 @@ PRODUCT_PACKAGES += \
 
 # GPS configs
 PRODUCT_PACKAGES += \
-    flp.conf \
-    gps.conf \
+    flp.conf.moto \
+    gps.conf.moto \
     izat.conf
 
 # Health
