@@ -3,6 +3,8 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+PRODUCT_SOONG_NAMESPACES += device/qcom/common/vendor/telephony
+
 # Add common definitions for Qualcomm
 TARGET_COMMON_QTI_COMPONENTS += \
     audio \
